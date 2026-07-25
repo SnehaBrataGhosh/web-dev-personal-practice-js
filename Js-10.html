@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Day 10</title>
+    <script>
+        class Person{
+
+          constructor(name){
+              this.name = name;
+
+              if(name){
+                  alert('Name : ' + name);
+              }else{
+                  alert('Please enter the name');
+              }
+          }
+          setName(name){
+
+            if(name == null){
+                  alert('Please enter the name');
+              }
+          }
+          getName(name){
+            return this.name;
+          }
+
+      }
+
+      let person = new Person(name);
+      person.setName()
+
+    </script>
+</head>
+<body>
+
+</body>
+</html>

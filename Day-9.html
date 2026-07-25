@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JS-9</title>
+    <script>
+        class Person{
+            constructor(name){
+                this.name = name;
+            }
+
+            info(){
+                console.log(`${this.name}`);
+            }
+            setName(name){
+                this.name=name;
+            }
+
+            getName(){
+                return this.name;
+            }
+        }
+
+        var person = new Person('Jeet Ghosh');
+        person.info();
+        let Name = person.getName();
+        console.log(Name);
+    </script>
+</head>
+<body>
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Day 10 pt2</title>
+    <script>
+
+
+        class createdDate {
+          constructor() {
+            this.createdDate = new Date();
+          }
+          setDate(args) {
+            if (args == null) {
+              alert('Please enter the date');
+            } else {
+              this.getDate(args);
+            }
+          }
+          getDate(args) {
+            alert('The date of birth is ' + args);
+          }
+        }
+
+        let dateString = "13-07-2004";
+        let date = new createdDate();
+        date.setDate(dateString);
+
+
+    </script>
+</head>
+<body>
+
+</body>
+</html>
