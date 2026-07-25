@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Day 5</title>
+    <script>
+
+        class Windows {
+            decor1;
+            decor2;
+
+            setDecor1 = function(decor1){
+                this.decor1 = decor1;
+            }
+            getDecor1 =function(){
+                return this.decor1
+            }
+            setDecor2 = function(decor2){
+               this.decor2 = decor2;
+            }
+            getDecor2 =function(){
+                return this.decor2;
+            }
+        }
+        let decors = new Windows();
+
+        decors.setDecor1('Flowers');
+        decors.setDecor2('Hooks');
+
+        let d1 = decors.getDecor1();
+        let d2 = decors.getDecor2();
+
+        console.log(d1);
+        console.log(d2);
+    </script>
+</head>
+<body>
+
+</body>
+</html>

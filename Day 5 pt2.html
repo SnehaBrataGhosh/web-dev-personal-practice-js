@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Day 5</title>
+    <script>
+
+        class Person {
+            name;
+            email;
+
+            setName = function(name){
+               this.name = name;
+            }
+            getName=function(){
+                return this.name;
+            }
+            setEmail = function(email){
+               this.email = email;
+            }
+            getEmail =function(){
+                return this.email;
+            }
+        }
+
+        function createPerson(name){
+            let person = new Person();
+            person.setName(name);
+            return person;
+        }
+        let person = createPerson('Jeet Ghosh');
+        console.log(person.getName());
+
+    </script>
+</head>
+<body>
+
+</body>
+</html>
