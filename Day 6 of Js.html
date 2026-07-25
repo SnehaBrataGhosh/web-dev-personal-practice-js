@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Js Day6 Dom</title>
+    <script>
+
+        class Person{
+
+        }
+
+        function createPerson(){
+            let a = 'Creating a person';
+             console.log(a);
+        }
+        createPerson();
+
+        function readPerson(){
+            console.log('Reading a person');
+        }
+        readPerson()
+
+        function updatePerson(){
+            let c = 'Updating a person';
+            console.log(c);
+        }
+        updatePerson();
+
+        function delPerson(){
+            let d = 'Deleting a person';
+            console.log(d);
+        }
+        delPerson();
+
+    </script>
+</head>
+<body>
+        <div id="root" class="blue">
+                Root
+        </div>
+
+        <button id="idButton" class="classButton">
+            Hello I am button.
+
+        </button>
+        <script>
+            let btn = document.getElementById("idButton");
+            console.log(btn.innerText);
+            console.log(btn.id);
+            console.log(btn.getAttribute('id'));
+            console.log(btn.getAttribute('class'));
+
+
+
+
+
+<!--            var root = document.getElementById("root");-->
+<!--            console.log(root.innerText);-->
+<!--            console.log(root.id)-->
+<!--            console.log(root.getAttribute('id'));-->
+<!--            console.log(root.getAttribute('class'))-->
+
+        </script>
+
+</body>
+</html>
