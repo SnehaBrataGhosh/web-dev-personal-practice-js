@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Day 3 of JS</title>
+    <script>
+        var name = 'Jeet Ghosh';
+        function Display(args){  // This is dynamic
+                alert('This is dynamic : '+ args);
+<!--                alert('This is hard coded : '+ args);-->
+        }
+        Display(name);
+
+        function disHardCoded(args){
+                alert('This is hard coded : '+ args);
+        }
+        disHardCoded('David');
+
+        function info(args){
+                alert('Length of Arguments : ' + args.length);
+        }
+        info(name);
+
+        var firstName = 'Sneho';
+        var lastName = 'Ghosh';
+        function disFullName(firstName, lastName){
+            alert('Display the name : '+ firstName + ' ' + lastName);
+        }
+        disFullName(firstName, lastName);
+
+
+    </script>
+</head>
+<body>
+
+
+
+</body>
+</html>
