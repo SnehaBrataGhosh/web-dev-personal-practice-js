@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Day of Js Class</title>
+    <script>
+        class Person {
+            firstName;
+            lastName;
+
+            setFirstName = function(firstName) {
+                this.firstName = firstName;
+            }
+
+            getFirstName = function() {
+                return this.firstName;
+            }
+
+            setLastName = function(lastName) {
+                this.lastName = lastName;
+            }
+
+            getLastName = function() {
+                return this.lastName;
+            }
+        }
+
+        var hey = 'Jeet';
+        var hey2 = 'Ghosh';
+        var person = new Person();
+
+        person.setFirstName(hey);
+        person.setLastName(hey2);
+
+        var firstName = person.getFirstName();
+        var lastName = person.getLastName();
+
+        alert(firstName);
+        alert(lastName);
+
+    </script>
+
+</head>
+
+<body>
+
+</body>
+
+</html>
