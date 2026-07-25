@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Js - Classes</title>
+    <script>
+        // Declared a class called person.
+        class Person{
+                lastName = 'Ghosh';
+
+                info = function(lastName){
+                    alert( lastName) ;
+                    alert(this.lastName);
+
+                }
+        }
+        // Using a class
+        var person = new Person();
+<!--        alert(person);-->
+        person.firstName = 'Jeet';
+<!--        alert(person.firstName);-->
+        person.lastName;
+<!--        alert(person.lastName);-->
+        person.info('Jeet');
+
+
+
+
+
+
+
+
+        class AC{
+                name = 'Samsung(i am displaying due to this keyword)';
+
+                ac = function(name){
+                    alert(name) ;
+                    alert(this.name);
+
+                }
+        }
+        var a = new AC();
+        a.ac('LG(i am displaying due obj calling)');
+    </script>
+</head>
+<body>
+
+</body>
+</html>
